@@ -48,9 +48,13 @@
       autocorrect="off"
       autocapitalize="off"
       spellcheck="false"
+      autofocus
     />
     <div id="results" class="container"></div>
     <script src="db.js"></script>
     <script src="main.js"></script>
+    <script>
+      window.Android && window.Android.showIme()
+    </script>
   </body>
 </html>
