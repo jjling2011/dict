@@ -1,6 +1,6 @@
 Dict 是一个免费无广绿色的词典软件。自带英文、中文字、成语、歇后语词库，本地运行不需要网络。
 
-这是 windows 版，系统需要 .net framework 4.8 运行时。还有个安卓同款软件 [toolsbox](http://github.com/jjling2011/toolsbox)。
+这是 windows 版，系统需要 .net framework 4.8 运行时。还有个安卓同款软件 [toolbox](http://github.com/jjling2011/toolbox)。
 
 #### 截图
 
@@ -16,8 +16,9 @@ Dict 是一个免费无广绿色的词典软件。自带英文、中文字、成
 
 #### 感谢
 
-中文词典数据来源：  
-https://github.com/pwxcoo/chinese-xinhua
+中文字、词典数据来源：  
+https://github.com/pwxcoo/chinese-xinhua  
+https://github.com/mozillazg/pinyin-data
 
 英语词典数据来源：  
 https://github.com/1eez/103976  
